@@ -9,7 +9,7 @@
 - Main Camera;
 - Directional Light;
 - Ground — плоскость 20 × 20, материал `Assets/Materials/GroundMat.mat`;
-- Box — куб, материал `Assets/Materials/BoxMat.mat`;
+- Box — оранжевый куб 1.5 × 1.5 × 1.5, повёрнут на 45°, материал `Assets/Materials/BoxMat.mat`;
 - Ball — красная сфера, материал `Assets/Materials/BallMat.mat`.
 
 Материалы лежат в `Assets/Materials/`.
