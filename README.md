@@ -12,6 +12,8 @@
 - Box — куб, материал `Assets/Materials/BoxMat.mat`;
 - Ball — красная сфера, материал `Assets/Materials/BallMat.mat`.
 
+Материалы лежат в `Assets/Materials/`.
+
 ## Настройки проекта
 
 - Asset Serialization Mode = Force Text;
