@@ -9,7 +9,8 @@
 - Main Camera;
 - Directional Light;
 - Ground — плоскость 20 × 20, материал `Assets/Materials/GroundMat.mat`;
-- Box — куб, материал `Assets/Materials/BoxMat.mat`.
+- Box — куб, материал `Assets/Materials/BoxMat.mat`;
+- Ball — красная сфера, материал `Assets/Materials/BallMat.mat`.
 
 ## Настройки проекта
 
@@ -22,5 +23,5 @@
 
 1. Открыть проект в Unity 6000.6.7f1.
 2. Открыть `Assets/Scenes/MainScene.unity`.
-3. Убедиться, что Box стоит на полу.
+3. Убедиться, что Box и Ball стоят на полу и не пересекаются.
 4. Проверить, что в консоли нет ошибок.
