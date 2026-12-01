@@ -1,0 +1,27 @@
+# UnityGitPractice
+
+Учебный Unity-проект для практического задания по Git и GitHub.
+
+## Состав сцены
+
+`Assets/Scenes/MainScene.unity`:
+
+- Main Camera;
+- Directional Light;
+- Ground — плоскость 20 × 20, материал `Assets/Materials/GroundMat.mat`;
+- Box — куб, материал `Assets/Materials/BoxMat.mat`;
+- Ball — сфера, материал `Assets/Materials/BallMat.mat` (ветка `feature/add-ball`).
+
+## Настройки проекта
+
+- Asset Serialization Mode = Force Text;
+- Version Control Mode = Visible Meta Files.
+
+Сцены и префабы хранятся в текстовом YAML, `.meta`-файлы коммитятся вместе с ассетами.
+
+## Как проверить
+
+1. Открыть проект в Unity 6000.6.7f1.
+2. Открыть `Assets/Scenes/MainScene.unity`.
+3. Убедиться, что Box и Ball стоят на полу и не пересекаются.
+4. Проверить, что в консоли нет ошибок.
